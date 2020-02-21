@@ -1,3 +1,3 @@
 Welcome to the SimpleTest wiki!
 
-modified again
+modified again with a secret
